@@ -1,0 +1,19 @@
+#Pipeline of my project :
+
+PDF
+ ↓
+Extract Text
+ ↓
+Chunk Text
+ ↓
+Embeddings
+ ↓
+Vector Database
+ ↓
+User Question
+ ↓
+Similarity Search
+ ↓
+LLM
+ ↓
+Answer
