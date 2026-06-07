@@ -2,13 +2,13 @@
 
 PDF
  ↓
-Extract Text
+Extract Text : will read the information 
  ↓
-Chunk Text
+Chunk Text : divide the pdf into chunks so tht searching for desired answer becomes easier
  ↓
-Embeddings
+Embeddings : process of converting a text into a vector so tht it can represent its meaning
  ↓
-Vector Database
+Vector Database : all the vector embeddings gets stored here
  ↓
 User Question
  ↓
@@ -17,3 +17,7 @@ Similarity Search
 LLM
  ↓
 Answer
+
+Note : the process of indexing all the vector of chunks into a vector DB is called "INDEXNG"
+        and its the first step of RAG
+
